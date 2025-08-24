@@ -1,0 +1,8 @@
+src/*.exe
+src/InputTipCursor
+src/InputTipSymbol
+src/InputTip.ini
+test/
+todo/
+
+src/utils/app-update/target/*
